@@ -1,0 +1,11 @@
+skill,resource,url
+Statistics,Khan Academy Statistics,https://www.khanacademy.org/math/statistics-probability
+Machine Learning,scikit-learn Getting Started,https://scikit-learn.org/stable/getting_started.html
+Data Visualization,Matplotlib Tutorials,https://matplotlib.org/stable/tutorials/index.html
+Model Evaluation,scikit-learn Model Evaluation,https://scikit-learn.org/stable/modules/model_evaluation.html
+Deep Learning,PyTorch Tutorials,https://pytorch.org/tutorials/
+PyTorch,PyTorch Learn the Basics,https://docs.pytorch.org/tutorials/beginner/basics/intro.html
+Docker,Docker Get Started,https://docs.docker.com/get-started/
+Model Deployment,Streamlit Documentation,https://docs.streamlit.io/
+Excel,Microsoft Excel Help,https://support.microsoft.com/excel
+Power BI,Microsoft Learn Power BI,https://learn.microsoft.com/training/powerplatform/power-bi/

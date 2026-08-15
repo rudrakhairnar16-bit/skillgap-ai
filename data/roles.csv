@@ -1,0 +1,21 @@
+role,skill,importance,weight
+Data Scientist,Python,High,3
+Data Scientist,SQL,High,3
+Data Scientist,Pandas,Medium,2
+Data Scientist,NumPy,Medium,2
+Data Scientist,Statistics,High,3
+Data Scientist,Machine Learning,High,3
+Data Scientist,Data Visualization,Medium,2
+Data Scientist,Model Evaluation,Medium,2
+Machine Learning Engineer,Python,High,3
+Machine Learning Engineer,Machine Learning,High,3
+Machine Learning Engineer,Deep Learning,High,3
+Machine Learning Engineer,PyTorch,Medium,2
+Machine Learning Engineer,Docker,Medium,2
+Machine Learning Engineer,Model Deployment,High,3
+Data Analyst,SQL,High,3
+Data Analyst,Excel,High,3
+Data Analyst,Python,Medium,2
+Data Analyst,Data Visualization,High,3
+Data Analyst,Power BI,Medium,2
+Data Analyst,Statistics,Medium,2
